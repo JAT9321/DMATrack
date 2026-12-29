@@ -4,13 +4,6 @@ Official code for our paper on RGBT (visible + thermal infrared) visual object t
 
 > Paper title, authors and publication information will be added once available.
 
-## Highlights
-
-- **Backbone**: ViT-Base with a one-stream design, where the template and the search region are encoded jointly in a single token sequence.
-- **Dual-modality modeling**: `DMABlock` in `lib/models/layers/dma_blocks.py` fuses and exchanges RGB / TIR tokens, replacing the plain self-attention block.
-- **Candidate elimination (OCE)**: the early candidate elimination strategy is kept to prune search-region tokens at selected layers and reduce computation.
-- **Protocol**: trained on LasHeR, evaluated on LasHeR testing set / RGBT234 / GTOT.
-
 ## Repository structure
 
 ```
