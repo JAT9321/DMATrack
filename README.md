@@ -62,7 +62,7 @@ ${PROJECT_ROOT}
      |-- testingset/<sequence>/{visible, infrared, init.txt}
  -- RGBT234
      |-- <sequence>/{visible, infrared, init.txt}
- -- GTOT
+ -- RGBT210
      |-- <sequence>/{visible, infrared, init.txt}
 ```
 
